@@ -1,0 +1,5 @@
+{
+  "name": "ZenSpend - Minimal Expense Tracker",
+  "description": "A minimalist, mobile-first expense tracker featuring local storage, dark mode, and AI-powered spending insights using Gemini.",
+  "requestFramePermissions": []
+}
